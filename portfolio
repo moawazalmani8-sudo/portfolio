@@ -1,0 +1,43 @@
+
+<html lang="en">
+    <head>      <meta charset="UTF-8">
+    <meta name="viewport" content="width=,, initial-scale=1.0">
+    <title>portfolioi</title>
+</head>
+<body>
+   
+    <header>
+        <h1>Moawaz </h1>
+    <p>i love to learn web development</p>
+    <img src="file.enc" alt="my picture" height="100px" width="100px"> 
+<hr>
+    </header>
+    <!--portfolio section-->
+   <section>
+    <h2>Educatiopn</h2>
+     <ul>
+        <li>matric</li>
+        <li>inter</li>
+        <li>bs psychology</li>
+<hr>
+</section>
+        <h2>skills</h2>
+         <li>web development</li>
+         <li>leadership</li>
+         <li>communication</li>
+<hr>
+<section>
+        <h2>Hobbies</h2>
+         <li>Gaming</li>
+         <li>exercise</li>
+         <li>cricket</li>
+        <li>social media</li>
+        <hr>
+        </section>
+
+        <footer>
+        <h2>contact me</h2>
+        <li><b>email : </b>moawazalmani@gmail.com</li>
+</footer>
+    </ul>
+    </html>
